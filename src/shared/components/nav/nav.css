@@ -1,0 +1,30 @@
+nav {
+    min-height: 64px;
+    background: linear-gradient(90deg, #f3bdd0 0%, #fff 100%);
+    box-shadow: 0 2px 12px rgba(190, 90, 130, 0.2);
+    color: #5a2a3c;
+}
+
+nav h3 {
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+#nav-container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 64px;
+}
+
+#links {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+#links a:not(.chakra-button):hover {
+    color: #d6568a;
+}
